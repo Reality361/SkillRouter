@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 502" role="img" aria-labelledby="title desc">
+  <title id="title">SkillRouter database migration route</title>
+  <desc id="desc">Two selected skills use 2,050 of 2,500 tokens.</desc>
+  <style>
+    text {font-family:system-ui,Arial,sans-serif;fill:#192721}
+    .brand,.id,.usage {fill:#174937;font-weight:700}
+    .label,.caption {fill:#54665c}
+    .id,.cost {font-size:25px}
+  </style>
+  <rect width="1200" height="502" rx="18" fill="#f8f7f1"/>
+  <text class="brand" x="49" y="56" font-size="26">SkillRouter</text>
+  <text x="47" y="116" font-size="47" font-weight="700">Database migration</text>
+  <text class="caption" x="49" y="151" font-size="23">Plan a PostgreSQL backfill and review SQL indexes</text>
+  <rect x="47" y="187" width="1106" height="248" rx="12" fill="#fffefb" stroke="#dce3d9"/>
+  <text class="label" x="75" y="230" font-size="17" font-weight="700">SELECTED SKILLS</text>
+  <text class="label" x="1120" y="230" font-size="17" text-anchor="end" font-weight="700">TOKEN COST</text>
+  <text x="75" y="277" class="id">database-migration</text><text x="1120" y="277" class="cost" text-anchor="end">1,200</text>
+<text x="75" y="319" class="id">sql-performance</text><text x="1120" y="319" class="cost" text-anchor="end">850</text>
+  <rect x="75" y="348" width="1048" height="10" rx="5" fill="#e6ebe3"/>
+  <rect x="75" y="348" width="859.4" height="10" rx="5" fill="#387659"/>
+  <text class="usage" x="75" y="400" font-size="26">2,050 / 2,500 tokens used</text>
+  <text class="caption" x="1120" y="398" font-size="22" text-anchor="end">450 tokens remaining</text>
+  <text class="caption" x="48" y="473" font-size="19">BM25 retrieval · Greedy selection · Bundled synthetic catalog</text>
+</svg>
