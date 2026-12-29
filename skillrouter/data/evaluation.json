@@ -1,0 +1,78 @@
+[
+  {
+    "query": "Plan a PostgreSQL backfill and review SQL indexes",
+    "budget": 2500,
+    "capabilities": [
+      "postgres"
+    ],
+    "relevant": [
+      "database-migration",
+      "sql-performance"
+    ]
+  },
+  {
+    "query": "Review a Python pull request and add regression tests",
+    "budget": 1900,
+    "capabilities": [
+      "git"
+    ],
+    "relevant": [
+      "code-review",
+      "test-generation"
+    ]
+  },
+  {
+    "query": "Compare documents and verify the provenance of citations",
+    "budget": 2000,
+    "capabilities": [],
+    "relevant": [
+      "document-analysis",
+      "source-verification"
+    ]
+  },
+  {
+    "query": "Validate API response fields for backward compatibility",
+    "budget": 1000,
+    "capabilities": [],
+    "relevant": [
+      "api-contracts"
+    ]
+  },
+  {
+    "query": "Investigate an outage from service health and logs",
+    "budget": 1200,
+    "capabilities": [],
+    "relevant": [
+      "incident-triage"
+    ]
+  },
+  {
+    "query": "Inventory Python dependency licenses",
+    "budget": 900,
+    "capabilities": [],
+    "relevant": [
+      "dependency-audit"
+    ]
+  },
+  {
+    "query": "Check row counts and reconcile migrated PostgreSQL data",
+    "budget": 1500,
+    "capabilities": [
+      "postgres"
+    ],
+    "relevant": [
+      "data-validation"
+    ]
+  },
+  {
+    "query": "Organize Git commits and write release notes",
+    "budget": 1100,
+    "capabilities": [
+      "git"
+    ],
+    "relevant": [
+      "git-workflow",
+      "release-notes"
+    ]
+  }
+]

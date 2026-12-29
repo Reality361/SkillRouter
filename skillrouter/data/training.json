@@ -1,0 +1,61 @@
+[
+  {
+    "query": "PostgreSQL schema migration and rollback checklist",
+    "budget": 2400,
+    "capabilities": [
+      "postgres"
+    ],
+    "relevant": [
+      "database-migration",
+      "rollback-planning"
+    ]
+  },
+  {
+    "query": "Review Python code changes and design regression coverage",
+    "budget": 1800,
+    "capabilities": [],
+    "relevant": [
+      "code-review",
+      "test-generation"
+    ]
+  },
+  {
+    "query": "Synthesize research articles with verified citations",
+    "budget": 1900,
+    "capabilities": [],
+    "relevant": [
+      "document-analysis",
+      "source-verification"
+    ]
+  },
+  {
+    "query": "Prepare release notes from Git commits",
+    "budget": 1400,
+    "capabilities": [
+      "git"
+    ],
+    "relevant": [
+      "release-notes",
+      "git-workflow"
+    ]
+  },
+  {
+    "query": "Check SQL indexes and reconcile migrated data",
+    "budget": 1400,
+    "capabilities": [
+      "postgres"
+    ],
+    "relevant": [
+      "sql-performance",
+      "data-validation"
+    ]
+  },
+  {
+    "query": "Check a web form with keyboard navigation",
+    "budget": 1000,
+    "capabilities": [],
+    "relevant": [
+      "accessibility-review"
+    ]
+  }
+]

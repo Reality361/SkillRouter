@@ -1,0 +1,14 @@
+{
+  "code-review": {
+    "success": 8,
+    "failure": 2
+  },
+  "database-migration": {
+    "success": 9,
+    "failure": 1
+  },
+  "source-verification": {
+    "success": 5,
+    "failure": 2
+  }
+}

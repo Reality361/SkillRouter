@@ -1,0 +1,183 @@
+[
+  {
+    "id": "database-migration",
+    "description": "Plan PostgreSQL schema migrations, backfill batches and check rollback readiness.",
+    "tokens": 1200,
+    "tags": [
+      "postgres",
+      "schema",
+      "migration"
+    ],
+    "requires": [
+      "postgres"
+    ],
+    "depends_on": []
+  },
+  {
+    "id": "sql-performance",
+    "description": "Review PostgreSQL SQL queries, indexes and query plans for regressions during migrations.",
+    "tokens": 850,
+    "tags": [
+      "sql",
+      "postgres",
+      "index"
+    ],
+    "requires": [
+      "postgres"
+    ],
+    "depends_on": []
+  },
+  {
+    "id": "test-generation",
+    "description": "Design regression tests for changes to application code, APIs and migrated data.",
+    "tokens": 900,
+    "tags": [
+      "python",
+      "testing",
+      "regression"
+    ],
+    "requires": [],
+    "depends_on": []
+  },
+  {
+    "id": "code-review",
+    "description": "Review a Python pull request for correctness, security and maintainability.",
+    "tokens": 700,
+    "tags": [
+      "python",
+      "review",
+      "diff"
+    ],
+    "requires": [],
+    "depends_on": []
+  },
+  {
+    "id": "git-workflow",
+    "description": "Organize commits, resolve Git merge conflicts and prepare an auditable pull request.",
+    "tokens": 500,
+    "tags": [
+      "git",
+      "commits"
+    ],
+    "requires": [
+      "git"
+    ],
+    "depends_on": []
+  },
+  {
+    "id": "source-verification",
+    "description": "Evaluate cited sources, publication context and evidence quality for literature research.",
+    "tokens": 650,
+    "tags": [
+      "research",
+      "citations",
+      "provenance"
+    ],
+    "requires": [],
+    "depends_on": []
+  },
+  {
+    "id": "document-analysis",
+    "description": "Synthesize literature and compare documents with traceable citations and evidence gaps.",
+    "tokens": 1100,
+    "tags": [
+      "research",
+      "documents",
+      "synthesis"
+    ],
+    "requires": [],
+    "depends_on": [
+      "source-verification"
+    ]
+  },
+  {
+    "id": "rollback-planning",
+    "description": "Prepare a PostgreSQL migration rollback sequence and schema validation checklist.",
+    "tokens": 600,
+    "tags": [
+      "postgres",
+      "rollback",
+      "migration"
+    ],
+    "requires": [
+      "postgres"
+    ],
+    "depends_on": [
+      "database-migration"
+    ]
+  },
+  {
+    "id": "api-contracts",
+    "description": "Review API contracts and confirm backward compatibility of request and response fields.",
+    "tokens": 550,
+    "tags": [
+      "api",
+      "compatibility"
+    ],
+    "requires": [],
+    "depends_on": []
+  },
+  {
+    "id": "release-notes",
+    "description": "Draft release notes based on Git commits and user-visible changes.",
+    "tokens": 450,
+    "tags": [
+      "release",
+      "git"
+    ],
+    "requires": [],
+    "depends_on": [
+      "git-workflow"
+    ]
+  },
+  {
+    "id": "data-validation",
+    "description": "Check migrated data with row counts, null checks and reconciliation queries.",
+    "tokens": 500,
+    "tags": [
+      "migration",
+      "validation",
+      "sql"
+    ],
+    "requires": [
+      "postgres"
+    ],
+    "depends_on": []
+  },
+  {
+    "id": "incident-triage",
+    "description": "Correlate outage logs, timestamps and service health to triage incidents.",
+    "tokens": 750,
+    "tags": [
+      "logs",
+      "incident",
+      "operations"
+    ],
+    "requires": [],
+    "depends_on": []
+  },
+  {
+    "id": "dependency-audit",
+    "description": "Inventory Python dependencies and check version and license constraints.",
+    "tokens": 500,
+    "tags": [
+      "python",
+      "dependencies",
+      "license"
+    ],
+    "requires": [],
+    "depends_on": []
+  },
+  {
+    "id": "accessibility-review",
+    "description": "Review keyboard navigation, headings and screen-reader labels in web interfaces.",
+    "tokens": 500,
+    "tags": [
+      "web",
+      "accessibility",
+      "review"
+    ],
+    "requires": [],
+    "depends_on": []
+  }
+]
