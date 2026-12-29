@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f1">
+  <title>SkillRouter · Routing simulator</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/demo.js" defer></script>
+</head>
+<body>
+  <header class="masthead"><div class="frame"><div class="brand"><span class="mark" aria-hidden="true">↳</span> SkillRouter</div><span>Local simulator</span></div></header>
+  <main class="frame">
+    <section class="intro">
+      <h1>Skill routing simulator</h1>
+      <p>Compare routing decisions as the task, retrieval method and context budget change.</p>
+    </section>
+    <div class="workspace">
+      <section class="panel settings" aria-labelledby="settings-title">
+        <h2 id="settings-title">Route settings</h2>
+        <label for="scenario">Task</label>
+        <select id="scenario">
+          <option value="migration">Database migration</option>
+          <option value="review">Code review</option>
+          <option value="research">Literature research</option>
+        </select>
+        <label for="method">Ranker</label>
+        <select id="method">
+          <option value="bm25">BM25</option>
+          <option value="keyword">Keyword matching</option>
+          <option value="hybrid">Hybrid retrieval</option>
+        </select>
+        <label for="selector">Bundle selector</label>
+        <select id="selector">
+          <option value="greedy" selected>Greedy</option>
+          <option value="optimal">Branch and bound</option>
+        </select>
+        <div class="budget-label"><label for="budget">Context budget</label><output id="budget-value" for="budget">2,500 tokens</output></div>
+        <input id="budget" type="range" min="0" max="5000" step="50" value="2500">
+        <div class="range-label" aria-hidden="true"><span>0</span><span>5,000</span></div>
+        <div class="context"><h3>Task query</h3><p id="query"></p><h3>Available capabilities</h3><p id="capabilities"></p></div>
+      </section>
+      <section class="panel results" aria-labelledby="results-title">
+        <div class="results-head"><h2 id="results-title">Routing results</h2><span id="proof"></span></div>
+        <div class="metrics">
+          <div><span>Selected skills</span><strong id="selected-count">–</strong></div>
+          <div><span>Tokens used</span><strong id="used-tokens">–</strong></div>
+          <div><span>Tokens remaining</span><strong id="remaining">–</strong></div>
+        </div>
+        <div id="usage" class="meter" role="meter" aria-label="Budget used" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="usage-fill"></span></div>
+        <p id="load-order"></p>
+        <p id="status" role="status">Calculating route…</p>
+        <table>
+          <thead><tr><th scope="col">Skill</th><th scope="col">Score</th><th scope="col">Tokens</th><th scope="col">Decision</th></tr></thead>
+          <tbody id="ranking"></tbody>
+        </table>
+      </section>
+    </div>
+    <footer>Synthetic skill catalog. Scores reflect the selected ranker and any supplied feedback.</footer>
+  </main>
+</body>
+</html>
